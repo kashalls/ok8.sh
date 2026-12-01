@@ -40,6 +40,6 @@
     "@resvg/resvg-js": "^2.6.2",
     "@vueuse/core": "^15.0.0",
     "nuxt-auth-utils": "^0.6.0",
-    "satori": "^0.63.0"
+    "satori": "^0.64.0"
   }
 }
